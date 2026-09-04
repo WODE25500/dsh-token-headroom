@@ -1,7 +1,7 @@
-﻿# dsh-token-headroom bundle patch layer.
+# dsh-token-headroom bundle patch layer.
 # One bundled skill (skills/headroom/SKILL.md); the skill-filesystem provider
 # collects a bundle's skills/ dir into the bundled skill root at install time.
 # No runtime tools are injected.
 - insert:
     - id: token-headroom
-      name: './src/index.js'
+      name: 'dsh-token-headroom'
